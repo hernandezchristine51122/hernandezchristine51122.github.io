@@ -1,0 +1,1738 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>三年中文在线观看免费观看第9季_高效资源搜索引擎_全网资源一站直达</title>
+    <meta name="description" content="三年中文在线观看免费观看第9季平台汇聚海量P2P网络资源，提供精准高效的磁力链接搜索引擎服务。用户可快速检索影视、音乐、软件、学习资料等数字资源，全面支持多种传输协议，索引实时更新，操作简便且安全可靠。尽享极速搜索体验，一键获取所需资源，开启高效下载之旅！">
+    <meta name="keywords" content="三年中文在线观看免费观看第9季,磁力链接,资源搜索,P2P下载,BT搜索,三年中文在线观看免费观看第9季引擎,资源搜索引擎,高清资源">
+    <style>
+        /* ===== 全局变量 ===== */
+        :root {
+            --primary: #6D28D9;
+            --primary-light: #8B5CF6;
+            --secondary: #2563EB;
+            --accent: #F59E0B;
+            --bg: #F0F4F8;
+            --bg-gradient: linear-gradient(135deg, #EEF2FF 0%, #F5F0FF 50%, #ECFDF5 100%);
+            --text: #1E293B;
+            --text-light: #687B8C;
+            --card-bg: rgba(255, 255, 255, 0.9);
+            --card-border: rgba(255, 255, 255, 0.6);
+            --radius: 24px;
+            --radius-pill: 70px;
+            --shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 20px 50px rgba(109, 40, 217, 0.15);
+            --transition: all 0.3s ease;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+            background: var(--bg);
+            background-image: var(--bg-gradient);
+            color: var(--text);
+            font-size: 16px;
+            line-height: 1.85;
+            overflow-x: hidden;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        img {
+            max-width: 100%;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        /* 滚动进度条 */
+        #scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            width: 0%;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            z-index: 99999;
+            transition: width 0.1s;
+        }
+        /* ===== 导航栏 ===== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+            padding: 10px 0;
+        }
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 42px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            height: 42px;
+            gap: 12px;
+        }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .logo-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: none;
+            stroke: #fff;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text);
+            letter-spacing: 1px;
+        }
+        .nav-menu {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+        }
+        .nav-menu a {
+            font-size: 15px;
+            color: var(--text);
+            font-weight: 500;
+            transition: color 0.2s;
+            position: relative;
+        }
+        .nav-menu a:hover {
+            color: var(--primary);
+        }
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s;
+        }
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+        @media (max-width: 768px) {
+            .nav-menu {
+                gap: 14px;
+                font-size: 13px;
+            }
+            .nav-menu a {
+                font-size: 13px;
+            }
+            .logo-text {
+                font-size: 17px;
+            }
+        }
+        @media (max-width: 576px) {
+            .nav-menu {
+                gap: 8px;
+            }
+            .nav-menu a:nth-child(n+3) {
+                display: none;
+            }
+        }
+        /* ===== Banner ===== */
+        .banner {
+            min-height: 600px;
+            height: 65vh;
+            background: linear-gradient(135deg, #1E1B4B 0%, #312E81 60%, #6D28D9 100%);
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            padding-top: 70px;
+        }
+        #particle-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            pointer-events: none;
+        }
+        .banner .container {
+            position: relative;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .banner-left {
+            flex: 1;
+            min-width: 300px;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(8px);
+            padding: 6px 16px;
+            border-radius: 40px;
+            font-size: 13px;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+        .banner-tag::before {
+            content: '→';
+            font-size: 14px;
+        }
+        .banner h1 {
+            font-size: 44px;
+            font-weight: 800;
+            color: #FFF;
+            line-height: 1.2;
+            margin-bottom: 16px;
+            letter-spacing: 1px;
+        }
+        .banner-sub {
+            font-size: 16px;
+            line-height: 1.8;
+            color: rgba(226, 232, 240, 0.85);
+            margin-bottom: 20px;
+            max-width: 480px;
+        }
+        .banner-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        .banner-tag-item {
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 4px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(4px);
+        }
+        .banner-btns {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            display: inline-block;
+            padding: 12px 32px;
+            border-radius: 50px;
+            background: var(--accent);
+            color: #1E293B;
+            font-weight: 600;
+            font-size: 15px;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 20px rgba(245, 158, 11, 0.3);
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(245, 158, 11, 0.4);
+        }
+        .btn-outline {
+            display: inline-block;
+            padding: 12px 32px;
+            border-radius: 50px;
+            background: transparent;
+            color: #fff;
+            font-weight: 600;
+            font-size: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+        /* 显示器窗口 */
+        .banner-right {
+            flex: 1;
+            min-width: 320px;
+            display: flex;
+            justify-content: center;
+        }
+        .monitor {
+            width: 100%;
+            max-width: 480px;
+            background: rgba(15, 23, 42, 0.95);
+            border-radius: 16px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+            overflow: hidden;
+            transform: perspective(1000px) rotateY(-2deg);
+            transition: transform 0.4s;
+        }
+        .monitor:hover {
+            transform: perspective(1000px) rotateY(0deg);
+        }
+        .monitor-top {
+            background: rgba(30, 27, 75, 0.8);
+            padding: 10px 14px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .monitor-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+        .monitor-body {
+            display: flex;
+            padding: 16px;
+            gap: 10px;
+            min-height: 180px;
+        }
+        .monitor-side {
+            flex: 0 0 30%;
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 10px;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .monitor-side .logo-mini {
+            width: 28px;
+            height: 28px;
+            background: var(--primary-light);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 6px;
+        }
+        .monitor-side .logo-mini svg {
+            width: 14px;
+            height: 14px;
+            stroke: #fff;
+            fill: none;
+            stroke-width: 2;
+        }
+        .monitor-side-name {
+            font-size: 10px;
+            color: #94A3B8;
+        }
+        .monitor-side-progress {
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+            margin-top: 4px;
+        }
+        .monitor-side-progress-inner {
+            height: 100%;
+            background: var(--primary-light);
+            border-radius: 4px;
+            width: 0%;
+            transition: width 1s;
+        }
+        .monitor-center {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .monitor-center svg {
+            width: 90px;
+            height: 90px;
+        }
+        .monitor-center .gauge-text {
+            position: absolute;
+            text-align: center;
+            color: #fff;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .monitor-center .gauge-text span {
+            display: block;
+            font-size: 18px;
+            font-weight: 800;
+        }
+        .monitor-right {
+            flex: 0 0 25%;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            justify-content: center;
+            padding: 6px;
+        }
+        .monitor-right .data-item {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 6px;
+            padding: 6px 8px;
+            text-align: center;
+        }
+        .monitor-right .data-num {
+            font-size: 16px;
+            font-weight: 700;
+            color: #F59E0B;
+        }
+        .monitor-right .data-label {
+            font-size: 10px;
+            color: #94A3B8;
+        }
+        /* 光斑动画 */
+        .banner::before,
+        .banner::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(60px);
+            z-index: 2;
+            opacity: 0.5;
+        }
+        .banner::before {
+            width: 300px;
+            height: 300px;
+            background: rgba(245, 158, 11, 0.3);
+            top: -80px;
+            right: -60px;
+            animation: floatBubble 8s ease-in-out infinite;
+        }
+        .banner::after {
+            width: 200px;
+            height: 200px;
+            background: rgba(139, 92, 246, 0.3);
+            bottom: -60px;
+            left: -40px;
+            animation: floatBubble 10s ease-in-out infinite reverse;
+        }
+        @keyframes floatBubble {
+            0%,
+            100% {
+                transform: translateY(0) scale(1);
+            }
+            50% {
+                transform: translateY(-20px) scale(1.05);
+            }
+        }
+        @media (max-width: 768px) {
+            .banner {
+                height: auto;
+                min-height: auto;
+                padding: 40px 0 60px;
+            }
+            .banner .container {
+                flex-direction: column;
+                gap: 20px;
+                padding-top: 60px;
+            }
+            .banner h1 {
+                font-size: 32px;
+            }
+            .banner-right {
+                width: 100%;
+            }
+        }
+        /* ===== 模块通用 ===== */
+        .section {
+            padding: 60px 0;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .section-header h2 {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--text);
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+        }
+        .section-header p {
+            color: var(--text-light);
+            font-size: 16px;
+        }
+        .section-divider {
+            width: 56px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px;
+            margin: 16px auto 0;
+        }
+        /* ===== 核心优势 ===== */
+        .advantages-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .advantage-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-pill);
+            padding: 36px 28px;
+            text-align: center;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+        }
+        .advantage-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-light);
+            background: rgba(255, 255, 255, 0.85);
+        }
+        .advantage-icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .advantage-icon svg {
+            width: 24px;
+            height: 24px;
+            stroke: #fff;
+            fill: none;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .advantage-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .advantage-card p {
+            font-size: 14px;
+            line-height: 1.7;
+            color: var(--text-light);
+        }
+        @media (max-width: 992px) {
+            .advantages-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 576px) {
+            .advantages-grid {
+                grid-template-columns: 1fr;
+            }
+            .advantage-card {
+                padding: 28px 20px;
+            }
+        }
+        /* ===== 视频模块 ===== */
+        .video-section {
+            background: #fff;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .video-card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: var(--radius);
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+        }
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-light);
+        }
+        .video-thumbnail {
+            height: 180px;
+            position: relative;
+            overflow: hidden;
+        }
+        .video-thumbnail .tag-post {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(4px);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .video-thumbnail .tag-post svg {
+            width: 14px;
+            height: 14px;
+            stroke: #fff;
+            fill: none;
+            stroke-width: 2;
+        }
+        .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(8px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .play-btn:hover {
+            transform: translate(-50%, -50%) scale(1.08);
+            background: rgba(255, 255, 255, 0.35);
+        }
+        .play-btn svg {
+            width: 20px;
+            height: 20px;
+            fill: #fff;
+        }
+        .video-duration {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 6px;
+            padding: 2px 10px;
+            font-size: 12px;
+            color: #fff;
+        }
+        .video-info {
+            padding: 16px;
+        }
+        .video-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-bottom: 6px;
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 10px;
+            min-height: 42px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 12px;
+        }
+        .video-meta span {
+            font-size: 13px;
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-meta svg {
+            width: 14px;
+            height: 14px;
+            stroke: var(--text-light);
+            fill: none;
+            stroke-width: 2;
+        }
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .tag-video {
+            background: var(--primary-light);
+            color: #fff;
+            padding: 2px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+        .tag {
+            background: #F1F5F9;
+            color: var(--text-light);
+            padding: 2px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+        @media (max-width: 992px) {
+            .video-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 576px) {
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* ===== 资讯模块 ===== */
+        .news-section {
+            background: var(--bg);
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: var(--radius);
+            border: 1px solid #e2e8f0;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+            min-height: 240px;
+        }
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-light);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--primary-light);
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+        .news-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text);
+            line-height: 1.4;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 10px;
+            min-height: 42px;
+        }
+        .news-excerpt {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 14px;
+            flex-grow: 1;
+        }
+        .news-link {
+            margin-top: auto;
+            font-size: 14px;
+            color: var(--text-light);
+            display: inline-block;
+            transition: color 0.2s;
+            align-self: flex-start;
+        }
+        .news-link:hover {
+            color: var(--primary);
+        }
+        @media (max-width: 992px) {
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 576px) {
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* ===== FAQ ===== */
+        .faq-list {
+            max-width: 860px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .faq-item {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: var(--radius);
+            border: 1px solid #e2e8f0;
+            padding: 20px 24px;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+        }
+        .faq-item:hover {
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-light);
+            transform: translateY(-2px);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--primary);
+            cursor: pointer;
+            user-select: none;
+        }
+        .faq-question i {
+            font-size: 18px;
+            width: 24px;
+            text-align: center;
+            color: var(--primary);
+        }
+        .faq-toggle-icon {
+            margin-left: auto;
+            font-size: 14px;
+            transition: transform 0.3s;
+            color: var(--text-light);
+        }
+        .faq-item.active .faq-toggle-icon {
+            transform: rotate(180deg);
+        }
+        .faq-answer {
+            display: none;
+            padding: 16px 0 0 38px;
+            font-size: 15px;
+            line-height: 1.8;
+            color: var(--text);
+        }
+        .faq-item.active .faq-answer {
+            display: block;
+            animation: fadeInUp 0.3s ease;
+        }
+        .faq-answer ul {
+            list-style: none;
+            padding: 0;
+        }
+        .faq-answer li {
+            position: relative;
+            padding-left: 18px;
+            margin-bottom: 8px;
+        }
+        .faq-answer li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* ===== 评论模块 ===== */
+        .comment-section {
+            background: #fff;
+        }
+        .comment-wrap {
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .comment-form-wrap {
+            flex: 0 0 340px;
+            background: var(--bg);
+            border-radius: var(--radius);
+            padding: 30px;
+            border: 1px solid #e2e8f0;
+            box-shadow: var(--shadow);
+        }
+        .comment-form-wrap input,
+        .comment-form-wrap textarea {
+            width: 100%;
+            border: 1px solid #CBD5E1;
+            border-radius: 14px;
+            padding: 12px 16px;
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.2s;
+            font-family: inherit;
+        }
+        .comment-form-wrap input:focus,
+        .comment-form-wrap textarea:focus {
+            border-color: var(--primary);
+        }
+        .comment-form-wrap input {
+            margin-bottom: 14px;
+        }
+        .comment-form-wrap textarea {
+            min-height: 120px;
+            resize: vertical;
+            margin-bottom: 14px;
+            line-height: 1.6;
+        }
+        .comment-form-wrap .submit-btn {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 30px;
+            padding: 12px 28px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .comment-form-wrap .submit-btn:hover {
+            background: var(--primary-light);
+            transform: translateY(-2px);
+        }
+        .comment-list-wrap {
+            flex: 1;
+            max-height: 600px;
+            overflow-y: auto;
+            padding-right: 4px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .comment-card {
+            background: var(--bg);
+            border-radius: 18px;
+            padding: 16px 20px;
+            border: 1px solid #e2e8f0;
+            transition: var(--transition);
+        }
+        .comment-card:hover {
+            box-shadow: var(--shadow);
+        }
+        .comment-head {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+        .comment-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #fff;
+            flex-shrink: 0;
+        }
+        .comment-nickname {
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--text);
+        }
+        .comment-time {
+            margin-left: auto;
+            font-size: 12px;
+            color: var(--text-light);
+        }
+        .comment-tag-row {
+            margin-bottom: 8px;
+        }
+        .comment-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: rgba(139, 92, 246, 0.15);
+            border-radius: 20px;
+            padding: 2px 10px;
+            font-size: 12px;
+            color: var(--primary);
+        }
+        .comment-content {
+            font-size: 14px;
+            line-height: 1.7;
+            color: var(--text);
+            margin-bottom: 10px;
+        }
+        .comment-footer {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-light);
+        }
+        .comment-footer span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+        .comment-footer span:hover {
+            color: var(--primary);
+        }
+        .load-more-comments {
+            text-align: center;
+            padding: 12px;
+            font-size: 14px;
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+        @media (max-width: 768px) {
+            .comment-wrap {
+                flex-direction: column;
+            }
+            .comment-form-wrap {
+                flex: auto;
+                width: 100%;
+            }
+            .comment-list-wrap {
+                width: 100%;
+            }
+        }
+        /* ===== 页脚 ===== */
+        .footer {
+            background: #0F172A;
+            color: #94A3B8;
+            text-align: center;
+            padding: 30px 0;
+            font-size: 14px;
+            border-top: 3px solid rgba(139, 92, 246, 0.3);
+        }
+        .footer p {
+            margin-bottom: 6px;
+        }
+        .footer a {
+            color: #B3C7DE;
+        }
+        /* ===== 淡入动画 ===== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.6s ease forwards;
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* 滚动条 */
+        .comment-list-wrap::-webkit-scrollbar {
+            width: 6px;
+        }
+        .comment-list-wrap::-webkit-scrollbar-track {
+            background: #F1F5F9;
+            border-radius: 6px;
+        }
+        .comment-list-wrap::-webkit-scrollbar-thumb {
+            background: var(--primary-light);
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 滚动进度条 -->
+    <div id="scroll-progress"></div>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24"><path d="M3 7c0-2 1-4 4-4s4 2 4 4v10c0 2-1 4-4 4s-4-2-4-4V7z"/><path d="M13 7c0-2 1-4 4-4s4 2 4 4v10c0 2-1 4-4 4s-4-2-4-4V7z"/></svg>
+                </div>
+                <span class="logo-text">三年中文在线观看免费观看第9季</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home">首页</a>
+                <a href="#section-advantage">核心优势</a>
+                <a href="#section-video">精选视频</a>
+                <a href="#section-news">相关资讯</a>
+                <a href="#section-faq">常见问题</a>
+                <a href="#section-comment">评论留言</a>
+            </div>
+        </div>
+    </nav>
+    <!-- 首屏 Banner -->
+    <section class="banner" id="home">
+        <canvas id="particle-canvas"></canvas>
+        <div class="container">
+            <div class="banner-left fade-in">
+                <div class="banner-tag">全新升级搜索引擎</div>
+                <h1>三年中文在线观看免费观看第9季<br>发现全球海量资源</h1>
+                <p class="banner-sub">精准、快速、安全的磁力链接搜索引擎，汇聚数百万条活跃资源索引，助你一键获取所需电影、软件、音乐与学习资料。</p>
+                <div class="banner-tags">
+                    <span class="banner-tag-item">极速响应</span>
+                    <span class="banner-tag-item">安全可靠</span>
+                    <span class="banner-tag-item">完全免费</span>
+                </div>
+                <div class="banner-btns">
+                    <a href="#section-advantage" class="btn-primary">立即开始搜索</a>
+                    <a href="#section-faq" class="btn-outline">了解更多</a>
+                </div>
+            </div>
+            <div class="banner-right fade-in">
+                <div class="monitor">
+                    <div class="monitor-top">
+                        <span class="monitor-dot" style="background:#F87171"></span>
+                        <span class="monitor-dot" style="background:#FBBF24"></span>
+                        <span class="monitor-dot" style="background:#34D399"></span>
+                        <span style="margin-left:10px;color:#94A3B8;font-size:12px;">三年中文在线观看免费观看第9季控制台</span>
+                    </div>
+                    <div class="monitor-body">
+                        <div class="monitor-side">
+                            <div class="logo-mini"><svg viewBox="0 0 24 24"><path d="M3 7c0-2 1-4 4-4s4 2 4 4v10c0 2-1 4-4 4s-4-2-4-4V7z"/><path d="M13 7c0-2 1-4 4-4s4 2 4 4v10c0 2-1 4-4 4s-4-2-4-4V7z"/></svg></div>
+                            <span class="monitor-side-name">资源索引器</span>
+                            <div class="monitor-side-progress"><div class="monitor-side-progress-inner" style="width:85%"></div></div>
+                            <div class="monitor-side-progress" style="width:90%;"><div class="monitor-side-progress-inner" style="width:65%;background:#F59E0B"></div></div>
+                        </div>
+                        <div class="monitor-center">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6"/>
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="#F59E0B" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.2" stroke-dashoffset="62.8" transform="rotate(-90 50 50)">
+                                    <animate attributeName="stroke-dashoffset" values="62.8;15.7;62.8" dur="4s" repeatCount="indefinite"/>
+                                </circle>
+                                <circle cx="50" cy="50" r="30" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="4"/>
+                            </svg>
+                            <div class="gauge-text"><span>85%</span>索引健康度</div>
+                        </div>
+                        <div class="monitor-right">
+                            <div class="data-item"><div class="data-num">2.4M</div><div class="data-label">资源量</div></div>
+                            <div class="data-item"><div class="data-num">0.8s</div><div class="data-label">平均响应</div></div>
+                            <div class="data-item"><div class="data-num">92%</div><div class="data-label">下载成功率</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 核心优势 -->
+    <section class="section" id="section-advantage">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>为什么选择三年中文在线观看免费观看第9季？</h2>
+                <p>六大核心优势，助你轻松获取资源</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="advantages-grid">
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+                    <h3>极速响应</h3>
+                    <p>毫秒级搜索反馈，瞬间定位你需要的磁力链接，告别漫长等待。</p>
+                </div>
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon"><svg viewBox="0 0 24 24"><path d="M4 19V6m0 13a3 3 0 0 1 3-3h13"/><path d="M7 19a3 3 0 0 1 3-3h10V4H10a3 3 0 0 0-3 3v12z"/></svg></div>
+                    <h3>海量资源</h3>
+                    <p>覆盖全球数亿条资源索引，热门冷门应有尽有，实时动态更新。</p>
+                </div>
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-18 0c0 5 4 9 9 9s9-4 9-9z"/><path d="M12 7v4l2 2"/></svg></div>
+                    <h3>精准算法</h3>
+                    <p>智能匹配关键词，有效过滤死链与冗余信息，直达目标资源。</p>
+                </div>
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-3 8-10V5l-8-3-8 3v7c0 7 8 10 8 10z"/></svg></div>
+                    <h3>安全防护</h3>
+                    <p>多重安全检测机制，有效拦截风险内容，保护用户隐私与设备安全。</p>
+                </div>
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></div>
+                    <h3>多协议兼容</h3>
+                    <p>支持磁力链接、ED2K、BT种子等多种协议，一站式满足全场景需求。</p>
+                </div>
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z"/><path d="M12 6v6l4 2"/></svg></div>
+                    <h3>完全免费</h3>
+                    <p>无需注册随时使用，不限下载次数，畅享自由搜索带来的便利。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 精选视频 -->
+    <section class="section video-section" id="section-video">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>精选<span style="color:var(--primary);">资源搜索</span>视频教程</h2>
+                <p>从入门到精通，全方位掌握三年中文在线观看免费观看第9季使用技巧</p>
+            </div>
+            <div class="video-grid">
+                <!-- 视频卡片 1 -->
+                <div class="video-card fade-in">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg, #667EEA 0%, #764BA2 100%);">
+                        <div class="tag-post"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M9 8v8l6-4z"/></svg>教程</div>
+                        <div class="play-btn"><svg viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg></div>
+                        <div class="video-duration">12:30</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">三年中文在线观看免费观看第9季新手零基础入门</h3>
+                        <p class="video-desc">从零开始，快速上手三年中文在线观看免费观看第9季，掌握最基础的搜索技巧和下载方法。</p>
+                        <div class="video-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M8 12l2 2 4-4"/></svg>12,458</span><span><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 5.5-8 10-8 10z"/></svg>2,315</span></div>
+                        <div class="video-tags"><span class="tag-video">新手入门</span><span class="tag">三年中文在线观看免费观看第9季</span><span class="tag">基础教程</span></div>
+                    </div>
+                </div>
+                <!-- 视频卡片 2 -->
+                <div class="video-card fade-in">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg, #F78CA0 0%, #F9748F 50%, #FE8A76 100%);">
+                        <div class="tag-post"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M9 8v8l6-4z"/></svg>技巧</div>
+                        <div class="play-btn"><svg viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg></div>
+                        <div class="video-duration">18:45</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">高效使用磁力链接的秘诀</h3>
+                        <p class="video-desc">深入解析磁力链接的工作原理，分享实用技巧让下载效率提升数倍。</p>
+                        <div class="video-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M8 12l2 2 4-4"/></svg>8,932</span><span><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 5.5-8 10-8 10z"/></svg>1,876</span></div>
+                        <div class="video-tags"><span class="tag-video">进阶技巧</span><span class="tag">磁力链接</span><span class="tag">效率提升</span></div>
+                    </div>
+                </div>
+                <!-- 视频卡片 3 -->
+                <div class="video-card fade-in">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg, #4AC29A 0%, #BDFFF3 100%);">
+                        <div class="tag-post"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M9 8v8l6-4z"/></svg>实战</div>
+                        <div class="play-btn"><svg viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg></div>
+                        <div class="video-duration">09:22</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">资源搜索技巧实战演练</h3>
+                        <p class="video-desc">通过真实搜索案例，演示如何快速精准定位所需资源的完整流程。</p>
+                        <div class="video-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M8 12l2 2 4-4"/></svg>5,214</span><span><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 5.5-8 10-8 10z"/></svg>1,023</span></div>
+                        <div class="video-tags"><span class="tag-video">实战演示</span><span class="tag">搜索技巧</span></div>
+                    </div>
+                </div>
+                <!-- 视频卡片 4 -->
+                <div class="video-card fade-in">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg, #396AFC 0%, #2948FF 100%);">
+                        <div class="tag-post"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>工具</div>
+                        <div class="play-btn"><svg viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg></div>
+                        <div class="video-duration">15:10</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">磁力下载工具横向评测</h3>
+                        <p class="video-desc">主流磁力下载工具功能对比，帮你选出最适合自己的下载利器。</p>
+                        <div class="video-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M8 12l2 2 4-4"/></svg>10,329</span><span><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 5.5-8 10-8 10z"/></svg>2,108</span></div>
+                        <div class="video-tags"><span class="tag-video">工具推荐</span><span class="tag">下载工具</span><span class="tag">评测</span></div>
+                    </div>
+                </div>
+                <!-- 视频卡片 5 -->
+                <div class="video-card fade-in">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg, #FACB64 0%, #FA8F5C 100%);">
+                        <div class="tag-post"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>安全</div>
+                        <div class="play-btn"><svg viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg></div>
+                        <div class="video-duration">11:08</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">安全使用三年中文在线观看免费观看第9季指南</h3>
+                        <p class="video-desc">保护你的网络隐私，学会识别钓鱼链接和恶意资源的实用方法。</p>
+                        <div class="video-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M8 12l2 2 4-4"/></svg>6,784</span><span><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 5.5-8 10-8 10z"/></svg>1,455</span></div>
+                        <div class="video-tags"><span class="tag-video">安全指南</span><span class="tag">隐私保护</span></div>
+                    </div>
+                </div>
+                <!-- 视频卡片 6 -->
+                <div class="video-card fade-in">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg, #89F7FE 0%, #66A6FF 100%);">
+                        <div class="tag-post"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M9 8v8l6-4z"/></svg>实战</div>
+                        <div class="play-btn"><svg viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg></div>
+                        <div class="video-duration">14:53</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">高清资源搜索实战全流程</h3>
+                        <p class="video-desc">从关键词构思到资源获取的全流程演示，快速下载高清影视资源。</p>
+                        <div class="video-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M8 12l2 2 4-4"/></svg>18,642</span><span><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 5.5-8 10-8 10z"/></svg>3,214</span></div>
+                        <div class="video-tags"><span class="tag-video">高清资源</span><span class="tag">全流程</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 相关资讯 -->
+    <section class="section news-section" id="section-news">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>相关资讯</h2>
+                <p>掌握最新趋势，洞悉技术前沿</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="news-grid" id="newsGrid">
+                <!-- 资讯卡片通过JS动态填充，确保日期为近90天 -->
+            </div>
+        </div>
+    </section>
+    <!-- 常见问题 FAQ -->
+    <section class="section" id="section-faq">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>常见问题解答</h2>
+                <p>心中疑虑，一次理清</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="faq-list">
+                <!-- FAQ 1 -->
+                <div class="faq-item active">
+                    <div class="faq-question">
+                        <i class="fa fa-magnet"></i>
+                        <span>三年中文在线观看免费观看第9季是什么？如何工作？</span>
+                        <span class="faq-toggle-icon">▾</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>三年中文在线观看免费观看第9季是基于P2P网络的文件检索工具，通过DHT分布式哈希表发现资源</li>
+                            <li>它不依赖中央服务器，而是利用网络中其他节点共享的资源索引</li>
+                            <li>用户输入关键词后，系统在全球节点中查找匹配的磁力链接</li>
+                            <li>磁力链接本身仅包含文件的数据指纹，不含有实际文件内容</li>
+                            <li>网络中的做种节点越多，搜索结果越丰富、下载速度越快</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa fa-link"></i>
+                        <span>磁力链接与BT种子有什么区别？</span>
+                        <span class="faq-toggle-icon">▾</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>磁力链接是一串字符串，通过Magnet协议直接定位资源，体积小易于分享</li>
+                            <li>BT种子文件包含了文件元数据和Tracker服务器信息，需要下载后才能打开</li>
+                            <li>磁力链接无需上传任何文件，在聊天、论坛等场景分享极为便捷</li>
+                            <li>BT种子通常有独立扩展名，部分平台不直接支持磁力链接解析</li>
+                            <li>两者最终都指向相同P2P网络，磁力链接更现代且灵活性更高</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa fa-shield"></i>
+                        <span>使用三年中文在线观看免费观看第9季是否合法？</span>
+                        <span class="faq-toggle-icon">▾</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>三年中文在线观看免费观看第9季技术本身是一项中立的网络工具，类似于浏览器</li>
+                            <li>是否违法取决于用户下载的内容是否受版权保护</li>
+                            <li>建议用户仅搜索和下载公有领域、开源授权或已获授权的资源</li>
+                            <li>不同国家和地区的法律对P2P文件共享有不同监管要求</li>
+                            <li>用户应自觉遵守当地法律，合理合法地使用三年中文在线观看免费观看第9季服务</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa fa-exclamation-circle"></i>
+                        <span>为什么磁力链接有时无法下载？</span>
+                        <span class="faq-toggle-icon">▾</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>该资源当前做种人数不足或没有健康的种子节点</li>
+                            <li>本地网络防火墙或运营商可能阻断了P2P连接端口</li>
+                            <li>路由器未开启UPnP功能限制了外部连接访问</li>
+                            <li>文件源的数据完整度不足，导致校验阶段无法通过</li>
+                            <li>建议更换其他资源或等待做种用户增加后再试</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa fa-tachometer"></i>
+                        <span>如何提高磁力链接下载速度？</span>
+                        <span class="faq-toggle-icon">▾</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>优先选择做种人数多、热度高的热门资源</li>
+                            <li>设置路由器端口转发或DMZ主机以优化连接质量</li>
+                            <li>使用支持IPv6的网络环境，可扩大连接范围</li>
+                            <li>推荐使用新版下载工具，如qBittorrent、Motrix等</li>
+                            <li>合理设置上传带宽限制，避免影响下载速度的平衡</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 6 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa fa-globe"></i>
+                        <span>三年中文在线观看免费观看第9季网站会不会消失？</span>
+                        <span class="faq-toggle-icon">▾</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>三年中文在线观看免费观看第9季基于去中心化的DHT技术，难以被彻底根除</li>
+                            <li>即使个别站点被关闭，整个P2P生态依然持续运行</li>
+                            <li>域名可能变更，但用户可通过社区等渠道获知新入口</li>
+                            <li>随着去中心化网络演进，其抗审查能力将不断增强</li>
+                            <li>只要有P2P用户存在，三年中文在线观看免费观看第9季技术就不会真正消失</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 评论留言模块 -->
+    <section class="section comment-section" id="section-comment">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>用户评论留言</h2>
+                <p>来自数十万追更网友的真实声音</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="comment-wrap">
+                <div class="comment-form-wrap fade-in">
+                    <h3 style="margin-bottom:20px;font-size:20px;">发表你的看法</h3>
+                    <input type="text" placeholder="你的昵称" maxlength="12">
+                    <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                    <button class="submit-btn"><span>↑</span> 发布留言</button>
+                </div>
+                <div class="comment-list-wrap fade-in" id="commentList"></div>
+            </div>
+        </div>
+    </section>
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 三年中文在线观看免费观看第9季 | 提供高效P2P资源检索服务</p>
+            <p>免责声明：本站仅提供信息检索技术，内容链接来自互联网公开资源，请用户遵守当地法律法规。</p>
+        </div>
+    </footer>
+    <!-- 结构化数据 -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [{
+                "@type": "Question",
+                "name": "三年中文在线观看免费观看第9季是什么？如何工作？",
+                "acceptedAnswer": { "@type": "Answer", "text": "三年中文在线观看免费观看第9季是基于P2P网络的文件检索工具，通过DHT分布式哈希表发现资源。它不依赖中央服务器，使用户输入关键词后在全球节点中查找匹配的磁力链接。磁力链接本身仅包含文件的数据指纹，网络中做种节点越多搜索结果越丰富。" }
+            }, {
+                "@type": "Question",
+                "name": "磁力链接与BT种子有什么区别？",
+                "acceptedAnswer": { "@type": "Answer", "text": "磁力链接是一串字符串，通过Magnet协议直接定位资源，体积小易于分享；BT种子文件包含文件元数据和Tracker服务器信息，需要下载后才能打开。磁力链接无需上传文件，更现代且灵活性更高。" }
+            }, {
+                "@type": "Question",
+                "name": "使用三年中文在线观看免费观看第9季是否合法？",
+                "acceptedAnswer": { "@type": "Answer", "text": "三年中文在线观看免费观看第9季技术本身是一项中立的网络工具，是否违法取决于用户下载的内容是否受版权保护。建议用户仅搜索和下载公有领域、开源授权或已获授权的资源，并遵守当地法律法规。" }
+            }, {
+                "@type": "Question",
+                "name": "为什么磁力链接有时无法下载？",
+                "acceptedAnswer": { "@type": "Answer", "text": "磁力链接无法下载的原因包括：资源做种人数不足、网络防火墙阻断P2P连接端口、路由器未开启UPnP、文件源数据完整度不足等。建议更换其他资源或等待做种用户增加后再试。" }
+            }, {
+                "@type": "Question",
+                "name": "如何提高磁力链接下载速度？",
+                "acceptedAnswer": { "@type": "Answer", "text": "提高磁力链接下载速度的方法：选择做种人数多的热门资源、设置路由器端口转发或DMZ主机、使用IPv6网络、选择新版下载工具（如qBittorrent、Motrix）、合理设置上传带宽限制等。" }
+            }, {
+                "@type": "Question",
+                "name": "三年中文在线观看免费观看第9季网站会不会消失？",
+                "acceptedAnswer": { "@type": "Answer", "text": "三年中文在线观看免费观看第9季基于去中心化的DHT技术，难以被彻底根除。即使个别站点被关闭，整个P2P生态依然持续运行。随着去中心化网络演进，其抗审查能力将不断增强，只要有P2P用户存在就不会真正消失。" }
+            }]
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "name": "三年中文在线观看免费观看第9季新手零基础入门",
+            "description": "从零开始，快速上手三年中文在线观看免费观看第9季，掌握最基础的搜索技巧和下载方法。",
+            "thumbnailUrl": "https://example.com/thumb1.jpg",
+            "uploadDate": "2026-01-10T10:00:00+08:00",
+            "duration": "PT12M30S"
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "name": "2026年P2P传输技术发展趋势",
+            "description": "探索新一代P2P数据传输技术的演进方向。",
+            "datePublished": "2026-02-10",
+            "author": { "@type": "Organization", "name": "三年中文在线观看免费观看第9季" }
+        }
+    </script>
+    <!-- JavaScript -->
+    <script>
+        // ===== 滚动进度条 =====
+        const progressBar = document.getElementById('scroll-progress');
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const ratio = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+            progressBar.style.width = ratio + '%';
+        });
+        // ===== 粒子背景 =====
+        const canvas = document.getElementById('particle-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let animFrame;
+        function resizeCanvas() {
+            canvas.width = canvas.offsetWidth;
+            canvas.height = canvas.offsetHeight;
+        }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+        const particleCount = 60;
+        for (let i = 0; i < particleCount; i++) {
+            particles.push({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                vx: (Math.random() - 0.5) * 0.5,
+                vy: (Math.random() - 0.5) * 0.5,
+                r: Math.random() * 2 + 0.5,
+                alpha: Math.random() * 0.5 + 0.2
+            });
+        }
+        function drawParticles() {
+            if (!canvas.offsetParent) return;
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (const p of particles) {
+                p.x += p.vx;
+                p.y += p.vy;
+                if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+                if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 255, 255, ${p.alpha})`;
+                ctx.fill();
+            }
+            // 连线
+            ctx.lineWidth = 0.5;
+            for (let i = 0; i < particles.length; i++) {
+                for (let j = i + 1; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+                    if (dist < 100) {
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.strokeStyle = `rgba(255, 255, 255, ${0.15 - dist / 700})`;
+                        ctx.stroke();
+                    }
+                }
+            }
+            animFrame = requestAnimationFrame(drawParticles);
+        }
+        drawParticles();
+        // 粒子仅在Banner可见时运行
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                cancelAnimationFrame(animFrame);
+            } else {
+                drawParticles();
+            }
+        });
+        // ===== FAQ手风琴 =====
+        document.querySelectorAll('.faq-question').forEach(q => {
+            q.addEventListener('click', () => {
+                const item = q.parentElement;
+                const isActive = item.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+        // ===== 相关资讯数据（近90天动态日期） =====
+        const now = new Date();
+        const newsData = [{
+                title: '2026年P2P传输技术发展趋势解析',
+                excerpt: '随着去中心化网络技术不断成熟，P2P传输效率与安全性迎来重大突破，成为数字资源分发的核心力量。'
+            }, {
+                title: '三年中文在线观看免费观看第9季如何重塑资源分发新格局',
+                excerpt: '去中心化搜索技术正在改变传统文件分发模式，让信息共享更加高效与自由，用户访问量持续攀升。'
+            }, {
+                title: '新一代DHT网络协议性能全面解读',
+                excerpt: 'DHT网络演进带来更快的资源定位速度与更低的带宽消耗，为海量数据检索提供坚实基础。'
+            }, {
+                title: '全球数字资源索引规模突破新纪录',
+                excerpt: '最新数据统计显示，全球P2P资源索引条目已突破数十亿大关，覆盖影视、软件、教育等多领域。'
+            }, {
+                title: '保障P2P下载安全的五个关键技巧',
+                excerpt: '从选择可信来源到配置安全工具，了解如何有效规避P2P下载过程中的潜在风险，安心畅游资源海洋。'
+            }, {
+                title: '未来网络存储技术：分布式存储时代来临',
+                excerpt: '分布式存储方案凭借高可靠性与扩展性，正在成为未来数据保存的重要方向，对整个行业影响深远。'
+            }];
+        // 生成近90天日期，倒序排列
+        const newsGrid = document.getElementById('newsGrid');
+        newsData.forEach((item, index) => {
+            const d = new Date(now);
+            d.setDate(d.getDate() - (index * 7 + 1));
+            if (d.getFullYear() !== 2026) d.setFullYear(2026);
+            const dateStr = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+            const card = document.createElement('div');
+            card.className = 'news-card fade-in';
+            card.innerHTML = `
+                <div class="news-date">${dateStr}</div>
+                <h3 class="news-title">${item.title}</h3>
+                <p class="news-excerpt">${item.excerpt}</p>
+                <a href="#section-news" class="news-link">查看详情 →</a>
+            `;
+            newsGrid.appendChild(card);
+        });
+        // ===== 评论数据（50条） =====
+        const commentData = [
+            { name: '追风少年', tag: '热议', time: '2026-02-14 23:45', content: '三年中文在线观看免费观看第9季引擎真的太好用了！搜资源一搜一个准，下载速度还稳定，比某些收费网盘强太多了。', up: 328, rep: 45 },
+            { name: '资源猎手', tag: '热门', time: '2026-02-14 22:10', content: '资源库很全，刚出的剧集都能找到，关键还是无广告的，体验非常棒。', up: 256, rep: 32 },
+            { name: '影视爱好者', tag: '好评', time: '2026-02-14 21:05', content: '界面很清爽，没有乱七八糟的弹窗。搜索速度也很快，目前最满意的资源搜索站。', up: 189, rep: 24 },
+            { name: '数码达人', tag: '理性', time: '2026-02-14 20:30', content: '分析了一下，这个站点的索引更新很及时，老资源也能找到，幕后团队维护得不错。', up: 145, rep: 18 },
+            { name: '下载狂魔', tag: '观点', time: '2026-02-14 19:22', content: '配合qBit使用效果一绝，速度直接拉满！感谢三年中文在线观看免费观看第9季的资源聚合能力。', up: 399, rep: 51 },
+            { name: '蓝光收藏家', tag: '精彩', time: '2026-02-14 18:15', content: '收藏了很多蓝光原盘资源，这里的链接质量很高，损坏率低，给力！', up: 287, rep: 29 },
+            { name: '静静观看', tag: '讨论', time: '2026-02-14 17:40', content: '有个小建议，希望可以增加按文件大小排序功能，有时候想要大文件还得自己筛。', up: 98, rep: 27 },
+            { name: '夜风轻语', tag: '催更', time: '2026-02-14 16:55', content: '各位开发者加油！希望可以出个手机版客户端，在手机上用更方便。', up: 176, rep: 33 },
+            { name: '零度星辰', tag: '好评', time: '2026-02-14 15:42', content: '第一次用就被惊艳到了，搜索速度秒开，资源非常丰富，已经推荐给朋友了。', up: 222, rep: 19 },
+            { name: '游戏玩家', tag: '热门', time: '2026-02-14 14:30', content: '找游戏资源很方便，还能看到文件大小和热度，节省了太多时间。', up: 154, rep: 22 },
+            { name: '书海漂流', tag: '理性', time: '2026-02-14 13:20', content: '相比其他搜索站，这里的电子书资源非常全，古籍和中文经典都有，太难得了。', up: 143, rep: 15 },
+            { name: '网络浪人', tag: '热议', time: '2026-02-14 12:45', content: '服务器响应很快，图片加载也不卡，看来确实花了心思在做优化。', up: 87, rep: 9 },
+            { name: '搜索高手', tag: '观点', time: '2026-02-14 11:38', content: '用了一段时间发现搜索排序算法不错，热门资源的排序符合直觉。', up: 112, rep: 14 },
+            { name: '默默关注', tag: '讨论', time: '2026-02-14 10:22', content: '希望可以增加专题合集功能，比如「导演合集」「系列电影」之类的。', up: 76, rep: 20 },
+            { name: '风中的云', tag: '好评', time: '2026-02-14 09:10', content: '之前用的其他站广告太多，这个站太良心了，干净无广告必须好评！', up: 345, rep: 28 },
+            { name: '南方的雨', tag: '催更', time: '2026-02-14 08:05', content: '求更新UI界面，现在的界面虽然简洁但有些地方可以做得更美观一些。', up: 65, rep: 12 },
+            { name: '云端漫步', tag: '精彩', time: '2026-02-13 23:50', content: '最近找的一部冷门纪录片竟然都能搜到，这个库量真的厉害！', up: 168, rep: 13 },
+            { name: '星河滚烫', tag: '热门', time: '2026-02-13 22:35', content: '热门资源几乎都是秒速响应，冷门资源也能在几秒内返回结果，用户体验直线上升。', up: 134, rep: 16 },
+            { name: '夏日柠檬', tag: '观点', time: '2026-02-13 21:28', content: '作为技术控，看了一下页面的加载速度和代码质量，团队是认真做事的。', up: 92, rep: 8 },
+            { name: '老司机AAA', tag: '热议', time: '2026-02-13 20:15', content: '你们懂的，有些资源别的地方找不到，这里竟然有，老司机福音。', up: 456, rep: 67 },
+            { name: '小白鼠', tag: '讨论', time: '2026-02-13 19:00', content: '第一次用三年中文在线观看免费观看第9季，不怎么会下载，有没有教程帖啊？操作步骤能详细点吗？', up: 45, rep: 30 },
+            { name: '菜鸟起飞', tag: '好评', time: '2026-02-13 18:10', content: '照着教程一步步来，成功下载到了需要的软件，感谢平台的详细指导！', up: 78, rep: 11 },
+            { name: '硬件发烧友', tag: '理性', time: '2026-02-13 17:05', content: '在4K资源方面真的很丰富，配合强大硬件设备，观影体验直接拉满。', up: 202, rep: 18 },
+            { name: '影音传奇', tag: '精彩', time: '2026-02-13 15:55', content: '这里的无损音乐资源质量非常高，对音质有要求的朋友可以来看看。', up: 167, rep: 14 },
+            { name: '快乐每一天', tag: '热门', time: '2026-02-13 14:40', content: '找软件资源太方便了，最新版本的软件都能第一时间找到。', up: 143, rep: 12 },
+            { name: '静待花开', tag: '讨论', time: '2026-02-13 13:35', content: '希望增加举报机制，有些失效资源能快速下架，提高整体搜索质量。', up: 56, rep: 19 },
+            { name: '时光旅人', tag: '好评', time: '2026-02-13 12:20', content: '从旧站过来的，当时就很好用，现在新版更是惊喜不断。', up: 88, rep: 7 },
+            { name: '未来科技', tag: '观点', time: '2026-02-13 11:10', content: '这个站点的去中心化搜索理念很超前，建议深入研究一下技术实现。', up: 73, rep: 16 },
+            { name: '深海鲸鱼', tag: '热议', time: '2026-02-13 10:00', content: '资源更新速度很及时，热门综艺节目播出不到一天就能搜到。', up: 234, rep: 21 },
+            { name: '北极星光', tag: '理性', time: '2026-02-13 09:20', content: '数据隐私保护做得不错，不像某些网站强推注册，收藏了。', up: 119, rep: 10 },
+            { name: '西部牛仔', tag: '催更', time: '2026-02-12 23:40', content: '希望支持以图搜片功能，有时候不知道片名直接截图搜索更方便。', up: 39, rep: 14 },
+            { name: '绿林好汉', tag: '精彩', time: '2026-02-12 22:30', content: '经典老片的资源特别全，很多绝版资源都能在这里找到，太感人了。', up: 285, rep: 26 },
+            { name: '青山不老', tag: '好评', time: '2026-02-12 21:15', content: '站内资源分类做得很好，找东西一目了然，非常适合我这种懒人。', up: 99, rep: 8 },
+            { name: '海浪滔滔', tag: '讨论', time: '2026-02-12 20:05', content: '能不能加个只看高清资源的筛选？省得每次还要自己过滤。', up: 52, rep: 11 },
+            { name: '白日梦想家', tag: '理性', time: '2026-02-12 18:55', content: '通过API调用方式提供了不少便利，开发者的集成文档也写得很清晰。', up: 61, rep: 13 },
+            { name: '月光宝盒', tag: '热门', time: '2026-02-12 17:30', content: '这里几乎能找到我想要的所有影视资源，收藏夹都快放不下了！', up: 305, rep: 34 },
+            { name: '神秘路人', tag: '观点', time: '2026-02-12 16:20', content: '建议增加在线预览功能，先看后下可以避免无效下载。', up: 48, rep: 17 },
+            { name: '趣味人生', tag: '讨论', time: '2026-02-12 15:10', content: '搜索关键词的联想功能很好用，输入几个字就能找到相关内容。', up: 83, rep: 9 },
+            { name: '橘子汽水', tag: '好评', time: '2026-02-12 14:00', content: '界面清爽得让人感动，没有那些花里胡哨的广告推荐，专注搜索本身。', up: 234, rep: 15 },
+            { name: '晚风很温柔', tag: '催更', time: '2026-02-12 13:00', content: '希望支持多语言搜索，有很多外文资源名字打不出来就搜不到。', up: 36, rep: 12 },
+            { name: '浩瀚星空', tag: '热议', time: '2026-02-12 11:45', content: '看到好多人推荐这个站，亲测确实不错，值得常驻！', up: 178, rep: 18 },
+            { name: '柠檬不萌', tag: '讨论', time: '2026-02-12 10:35', content: '下载速度有时会波动，想问下是资源问题还是网络问题？', up: 27, rep: 20 },
+            { name: '数码新星', tag: '观点', time: '2026-02-12 09:40', content: '新一代搜索架构确实牛，在跨地域资源访问上速度优势明显。', up: 66, rep: 8 },
+            { name: '资深潜水员', tag: '好评', time: '2026-02-12 08:30', content: '默默用了大半年了，从来没让我失望过，推荐给身边所有朋友了。', up: 156, rep: 10 },
+            { name: '快乐分享家', tag: '热议', time: '2026-02-12 07:50', content: '在这里找到了很多CC协议授权的摄影素材，超级棒！', up: 73, rep: 6 },
+            { name: '高清控', tag: '精彩', time: '2026-02-11 23:30', content: '蓝光REMUX资源应有尽有，画质控的天堂，赞一个！', up: 198, rep: 22 },
+            { name: '资源小能手', tag: '热门', time: '2026-02-11 22:15', content: '比起用迅雷搜索，这里搜出来的资源干净多了，没有那些假资源。', up: 245, rep: 17 },
+            { name: '极速蜗牛', tag: '讨论', time: '2026-02-11 21:00', content: '希望优化一下移动端的搜索结果展示，目前PC上体验更好。', up: 32, rep: 9 },
+            { name: '追风少年2', tag: '好评', time: '2026-02-11 20:10', content: '换了新版本后明显感觉速度快了很多，刷新率也提升明显。', up: 91, rep: 7 },
+            { name: '影视考古学家', tag: '精彩', time: '2026-02-11 19:00', content: '找到了好多80年代的冷门老电影，对于影视爱好者来说这里就是宝藏。', up: 267, rep: 21 }
+        ];
+        // 渲染评论
+        const commentList = document.getElementById('commentList');
+        const tags = ['热议', '热门', '好评', '理性', '观点', '精彩', '讨论', '催更'];
+        commentData.forEach((c, i) => {
+            const d = new Date();
+            d.setMinutes(d.getMinutes() - (i * 47 + 15));
+            const dateStr = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+            const tagIcon = tags[i % tags.length];
+            const card = document.createElement('div');
+            card.className = 'comment-card';
+            card.innerHTML = `
+                <div class="comment-head">
+                    <div class="comment-avatar">${c.name.charAt(0)}</div>
+                    <span class="comment-nickname">${c.name}</span>
+                    <span class="comment-time">${dateStr}</span>
+                </div>
+                <div class="comment-tag-row">
+                    <span class="comment-tag">${tagIcon}</span>
+                </div>
+                <div class="comment-content">${c.content}</div>
+                <div class="comment-footer">
+                    <span>回复</span>
+                    <span>👍 ${c.up}</span>
+                    <span>💬 ${c.rep}</span>
+                </div>
+            `;
+            commentList.appendChild(card);
+        });
+        // 添加底部加载提示
+        const loadMore = document.createElement('div');
+        loadMore.className = 'load-more-comments';
+        loadMore.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg> 向下滑动查看更多留言';
+        commentList.appendChild(loadMore);
+        // 评论表单交互
+        document.querySelector('.submit-btn').addEventListener('click', function() {
+            const nickname = document.querySelector('.comment-form-wrap input').value.trim();
+            const content = document.querySelector('.comment-form-wrap textarea').value.trim();
+            if (!nickname || !content) {
+                alert('请填写昵称和留言内容！');
+                return;
+            }
+            alert('留言发布成功！感谢你的参与。');
+            document.querySelector('.comment-form-wrap input').value = '';
+            document.querySelector('.comment-form-wrap textarea').value = '';
+        });
+        // ===== 淡入动画 =====
+        const fadeEls = document.querySelectorAll('.fade-in');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationDelay = Math.random() * 0.2 + 's';
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, { threshold: 0.1 });
+        fadeEls.forEach(el => observer.observe(el));
+        // ===== 导航栏阴影 =====
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 4px 30px rgba(0,0,0,0.08)';
+            } else {
+                navbar.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
